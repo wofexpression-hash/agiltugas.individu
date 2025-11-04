@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Klinik Mini - Health Desk</title>
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+</head>
+<body>
+  <div class="container">
+    <h1>🏥 Klinik Mini Health Desk</h1>
+    <div class="form-box">
+      <input type="text" id="nama" placeholder="Nama Pasien" />
+      <input type="text" id="keluhan" placeholder="Keluhan Pasien" />
+      <button id="tambah"><i class="fas fa-user-plus"></i> Tambah Pasien</button>
+    </div>
+
+    <h2>Daftar Pasien</h2>
+    <table>
+      <thead>
+        <tr>
+          <th>No. Antrian</th>
+          <th>Nama</th>
+          <th>Keluhan</th>
+          <th>Aksi</th>
+        </tr>
+      </thead>
+      <tbody id="tabelPasien"></tbody>
+    </table>
+
+    <div class="footer">
+      <button id="hapusSemua"><i class="fas fa-trash"></i> Hapus Semua</button>
+      <button id="resetNomor"><i class="fas fa-sync-alt"></i> Reset Nomor</button>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
